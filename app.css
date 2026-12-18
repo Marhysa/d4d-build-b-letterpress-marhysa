@@ -9,7 +9,14 @@
   so sketch.js can read them.
 */
 @theme static {
-  --color-display-bg: #111111;
+  --color-display-bg: #ECD9D3;
+  --color-display-fg: #928E89;
+  --color-display-primary: #7C352A;
+  --color-display-primary-foreground: #F7F2ED;
+  --color-display-accent: #7D6A89;
+  --color-display-accent-foreground: #D9CCE1;
+  --color-display-border: #E29B90;
+  --color-display-ring: #B7B1AB;
 }
 
 /* Preview only: scales the full-size Display to fit your browser window. */
